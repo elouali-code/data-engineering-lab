@@ -8,3 +8,5 @@ venv/
 *.duckdb.wal
 **/data/*
 !**/data/.gitkeep
+*.joblib
+**/reports/*.json
