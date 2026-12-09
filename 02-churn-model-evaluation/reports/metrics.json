@@ -1,0 +1,107 @@
+{
+  "best_model": "logistic_regression",
+  "cv": {
+    "baseline_prior": {
+      "roc_auc_mean": 0.5,
+      "roc_auc_std": 0.0,
+      "pr_auc_mean": 0.3980555555555555
+    },
+    "logistic_regression": {
+      "roc_auc_mean": 0.7920720874457908,
+      "roc_auc_std": 0.01405625490298635,
+      "pr_auc_mean": 0.7172164695121012
+    },
+    "hist_gradient_boosting": {
+      "roc_auc_mean": 0.7668881342790159,
+      "roc_auc_std": 0.013959422784970305,
+      "pr_auc_mean": 0.6884988248894879
+    }
+  },
+  "threshold": 0.25,
+  "test": {
+    "roc_auc": 0.7751422710045318,
+    "pr_auc": 0.6827104219507749,
+    "brier": 0.19267819788811,
+    "at_threshold": {
+      "threshold": 0.25,
+      "precision": 0.49774266365688485,
+      "recall": 0.9225941422594143,
+      "tp": 441,
+      "fp": 445,
+      "fn": 37,
+      "tn": 277
+    },
+    "expected_calibration_error": 0.06892817226345829,
+    "calibration": [
+      {
+        "bin": 0,
+        "n": 86,
+        "mean_predicted": 0.06589153645631825,
+        "observed_rate": 0.05813953488372093
+      },
+      {
+        "bin": 1,
+        "n": 157,
+        "mean_predicted": 0.14765278544741212,
+        "observed_rate": 0.11464968152866242
+      },
+      {
+        "bin": 2,
+        "n": 131,
+        "mean_predicted": 0.24841541191353708,
+        "observed_rate": 0.21374045801526717
+      },
+      {
+        "bin": 3,
+        "n": 141,
+        "mean_predicted": 0.34801964533214097,
+        "observed_rate": 0.2907801418439716
+      },
+      {
+        "bin": 4,
+        "n": 139,
+        "mean_predicted": 0.4515326694561504,
+        "observed_rate": 0.34532374100719426
+      },
+      {
+        "bin": 5,
+        "n": 129,
+        "mean_predicted": 0.552636762560262,
+        "observed_rate": 0.46511627906976744
+      },
+      {
+        "bin": 6,
+        "n": 139,
+        "mean_predicted": 0.6495358998721281,
+        "observed_rate": 0.5827338129496403
+      },
+      {
+        "bin": 7,
+        "n": 129,
+        "mean_predicted": 0.7493515272735782,
+        "observed_rate": 0.627906976744186
+      },
+      {
+        "bin": 8,
+        "n": 107,
+        "mean_predicted": 0.8440533492367835,
+        "observed_rate": 0.7383177570093458
+      },
+      {
+        "bin": 9,
+        "n": 42,
+        "mean_predicted": 0.9269935576101359,
+        "observed_rate": 0.8809523809523809
+      }
+    ]
+  },
+  "costs": {
+    "false_negative": 100.0,
+    "false_positive": 20.0
+  },
+  "n_rows": {
+    "train": 3600,
+    "valid": 1200,
+    "test": 1200
+  }
+}
