@@ -7,6 +7,7 @@ Each project folder is self-contained: README (goal, architecture, how to run, i
 
 ## Projects
 
-| # | Project | Area | Stack | Summary |
-|---|---------|------|-------|---------|
-| 01 | [duckdb-medallion-pipeline](01-duckdb-medallion-pipeline) | Data Engineering | Python, DuckDB, SQL, pytest | Bronze/silver/gold batch pipeline with quarantine table and SQL data quality gates. |
+| # | Project | Level | Area | Stack | Summary |
+|---|---------|-------|------|-------|---------|
+| 01 | [duckdb-medallion-pipeline](01-duckdb-medallion-pipeline) | Intermediate | Data Engineering | Python, DuckDB, SQL, pytest | Bronze/silver/gold batch pipeline with quarantine table and SQL data quality gates. |
+| 02 | [churn-model-evaluation](02-churn-model-evaluation) | Intermediate | AI/ML | Python, scikit-learn, pandas, pytest | Churn classifier with baseline, cross-validation, cost-based threshold and calibration. |
