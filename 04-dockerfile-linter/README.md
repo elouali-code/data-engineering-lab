@@ -19,7 +19,7 @@ make install
 make test
 make lint-good   # clean, exit 0
 make lint-bad    # prints findings, exit 1
-python -m dockerlint path/to/Dockerfile --strict   # warnings fail too
+PYTHONPATH=src python -m dockerlint path/to/Dockerfile --strict   # warnings fail too
 ```
 
 ## How it works

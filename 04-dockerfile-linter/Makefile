@@ -7,7 +7,7 @@ test:
 	python -m pytest -q
 
 lint-good:
-	python -m dockerlint examples/Dockerfile.good
+	PYTHONPATH=src python -m dockerlint examples/Dockerfile.good
 
 lint-bad:
-	python -m dockerlint examples/Dockerfile.bad || true
+	PYTHONPATH=src python -m dockerlint examples/Dockerfile.bad || true
