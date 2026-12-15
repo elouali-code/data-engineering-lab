@@ -1,0 +1,31 @@
+{
+  "n_train": 2400,
+  "n_test": 600,
+  "cv": {
+    "baseline_majority": {
+      "accuracy_mean": 0.2554166666666667,
+      "f1_macro_mean": 0.08138047305003224,
+      "f1_macro_std": 0.0002591152931986633
+    },
+    "tfidf_words+logreg": {
+      "accuracy_mean": 0.9729166666666668,
+      "f1_macro_mean": 0.9723026680919725,
+      "f1_macro_std": 0.008709748485293567
+    },
+    "tfidf_words+svm": {
+      "accuracy_mean": 0.9729166666666668,
+      "f1_macro_mean": 0.9723026680919725,
+      "f1_macro_std": 0.008709748485293567
+    },
+    "tfidf_words_chars+logreg": {
+      "accuracy_mean": 0.9729166666666668,
+      "f1_macro_mean": 0.9723026680919725,
+      "f1_macro_std": 0.008709748485293567
+    }
+  },
+  "best_model": "tfidf_words+logreg",
+  "test": {
+    "accuracy": 0.9866666666666667,
+    "f1_macro": 0.9864245500579676
+  }
+}
