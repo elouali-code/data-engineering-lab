@@ -13,3 +13,4 @@ Each project folder is self-contained: README (goal, architecture, how to run, i
 | 02 | [churn-model-evaluation](02-churn-model-evaluation) | Intermediate | AI/ML | Python, scikit-learn, pandas, pytest | Churn classifier with baseline, cross-validation, cost-based threshold and calibration. |
 | 03 | [cdc-scd2-pipeline](03-cdc-scd2-pipeline) | Advanced | Data Engineering | Python, DuckDB, SQL, pytest | Incremental CDC ingestion maintaining an SCD Type 2 dimension, with late data, dedupe and quality invariants. |
 | 04 | [dockerfile-linter](04-dockerfile-linter) | Beginner | Cloud/DevOps | Python, Docker, pytest | Rule-based Dockerfile linter teaching image best practices (pinning, layers, non-root, signals). |
+| 05 | [nlp-ticket-classifier](05-nlp-ticket-classifier) | Intermediate | AI/ML | Python, scikit-learn, TF-IDF, pytest | Support-ticket text classifier comparing baseline, linear models and char n-grams, with error analysis. |
