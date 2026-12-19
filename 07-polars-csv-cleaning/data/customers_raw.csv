@@ -1,0 +1,10 @@
+customer_id,full_name,email,signup_date,country,age,monthly_spend
+1,  alice MARTIN ,Alice.Martin@Example.com,2023-01-15,fr,34,120.50
+2,Bob Durand,bob.durand@example.com,15/02/2023,France,29,"1 050,00"
+3,carla  nguyen,CARLA@EXAMPLE.COM,2023-03-01,FR,,89.9
+3,carla  nguyen,CARLA@EXAMPLE.COM,2023-03-01,FR,,89.9
+4,David Lopez,not-an-email,2023-04-10,es,41,200
+5,Eva Rossi,eva.rossi@example.com,2023-13-45,IT,230,75
+6,Frank Weber,frank.weber@example.com,2023-05-20,Germany,52,
+7,Gina Silva,gina.silva@example.com,2023/06/11,pt,38,64.25
+8,,hugo@example.com,2023-07-07,es,27,45
