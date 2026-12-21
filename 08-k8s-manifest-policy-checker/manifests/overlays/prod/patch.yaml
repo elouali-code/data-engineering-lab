@@ -1,0 +1,12 @@
+- kind: Deployment
+  name: web
+  patch:
+    spec:
+      replicas: 3
+      template:
+        spec:
+          containers:
+            - name: web
+              image: nginx:1.27.3
+              resources:
+                limits: {cpu: 500m, memory: 512Mi}
