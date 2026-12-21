@@ -1,0 +1,5 @@
+- kind: Deployment
+  name: web
+  patch:
+    spec:
+      replicas: 1
