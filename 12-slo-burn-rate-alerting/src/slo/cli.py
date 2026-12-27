@@ -6,6 +6,7 @@ import argparse
 from .alerting import DEFAULT_RULES, replay
 from .burn import budget_remaining
 from .models import DAY, HOUR, MINUTE, SLO
+from .promrules import render_rules
 from .simulator import run, scenarios
 
 
@@ -23,11 +24,16 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--target", type=float, default=0.999)
     ap.add_argument("--latency", type=float, default=None,
                     help="evaluate a latency SLO with this bucket bound (seconds)")
+    ap.add_argument("--prom-rules", action="store_true",
+                    help="print the equivalent Prometheus alerting rules and exit")
     args = ap.parse_args(argv)
 
     sc = all_scenarios[args.scenario]
     slo = SLO("latency" if args.latency else "availability", args.target,
               period=7 * DAY, latency_threshold=args.latency)
+    if args.prom_rules:
+        print(render_rules(slo, DEFAULT_RULES), end="")
+        return 0
     db = run(sc)
     alerts = replay(db, slo, DEFAULT_RULES, start=HOUR, end=sc.duration, step=5 * MINUTE)
 
